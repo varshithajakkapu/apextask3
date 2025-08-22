@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Python Quiz with Timer & Indian Trending Memes</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <ul class="nav-links">
+        <li><a href="#" onclick="showSection('quiz')" class="active">Quiz</a></li>
+        <li><a href="#" onclick="showSection('meme')">Meme Generator</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="quiz" class="section active">
+      <div class="quiz-container">
+        <div id="quizLanding">
+          <h1>TAKE A QUIZ ♥</h1>
+          <h2>Test your Python fundamentals</h2>
+          <p class="rules">Total 10 questions and you will be given 5 minutes time.</p>
+          <button id="startQuiz">Start</button>
+        </div>
+        <div id="quizMain" style="display: none;">
+          <h1>Python Basics Quiz</h1>
+          <div class="progress-bar">
+            <span id="progressText">Question 1/10</span>
+            <div id="progressFill"></div>
+          </div>
+          <div class="timer-container">
+            <div id="timer">Time Left: 05:00</div>
+          </div>
+          <div id="quizContent">
+            <div id="question"></div>
+            <div id="options"></div>
+            <button id="submitAnswer">Submit Answer</button>
+          </div>
+          <div id="quizResult"></div>
+          <button id="nextQuestion" style="display: none;">Next Question</button>
+          <button id="restartQuiz" style="display: none;">Restart Quiz</button>
+        </div>
+      </div>
+      <div id="popup" class="popup">
+        <div class="popup-content">
+          <h2 id="popupMessage"></h2>
+          <button id="closePopup">Close</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="meme" class="section">
+      <div class="meme-container">
+        <h1>Meme Generator</h1>
+        <div id="memeContent">
+          <p id="memeTitle">Loading meme...</p>
+          <div id="memeLoading" class="loading-spinner" style="display: none;"></div>
+          <img id="memeImage" src="" alt="Indian Trending Meme" style="display: none;"/>
+        </div>
+        <button id="newMeme">Get New Meme</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
